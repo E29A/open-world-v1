@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Last Mile: Lantern Row — open world courier game</title>
+<style>
+  html,body{margin:0;height:100%;background:#07141d;overflow:hidden;font-family:Verdana,Geneva,sans-serif}
+  #wrap{position:fixed;inset:0;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#12394a,#041018 72%)}
+  canvas{width:min(100vw,160vh);height:min(62.5vw,100vh);display:block;box-shadow:0 24px 80px #000c;border-radius:10px}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="800" aria-label="Last Mile Lantern Row game canvas"></canvas></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
